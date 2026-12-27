@@ -1,0 +1,23 @@
+{
+  "name": "Pauseframe",
+  "short_name": "Pauseframe",
+  "description": "Design Instagram carousels and Stories.",
+  "id": "/pauseframe/",
+  "start_url": "/pauseframe/",
+  "scope": "/pauseframe/",
+  "lang": "en",
+  "categories": ["photo", "productivity"],
+  "display": "standalone",
+  "background_color": "#0b0c10",
+  "theme_color": "#0b0c10",
+  "icons": [
+    { "src": "/pauseframe/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/pauseframe/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/pauseframe/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Templates", "url": "/pauseframe/#carousel-templates", "icons": [{ "src": "/pauseframe/icon-192.png", "sizes": "192x192" }] },
+    { "name": "My carousels", "url": "/pauseframe/#my-carousels", "icons": [{ "src": "/pauseframe/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Studio", "url": "/pauseframe/#studio", "icons": [{ "src": "/pauseframe/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
